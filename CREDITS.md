@@ -16,3 +16,6 @@ angela-interface-skills 是 dukangalex 名下的自有化项目：
   改指本仓；技能正文未改（评审口径的精确性依赖原文措辞）
 - 本仓使用口径（与收录范围分开）：本地试用只启用其中 14 个，
   afk 与 upskill 因与本方调度纪律不合，仅存仓不用
+- 2026-12-18 月度维护吸收：better-layout 收缩规则与 better-motion
+  reduced-motion 配方，源自上游 v1.26.1（commit f8457b0）同批修订，
+  许可与致谢同上；新增技能 viewport-audit 仅记候选，未收录。
